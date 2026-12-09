@@ -374,7 +374,7 @@
     },
     "mohistmc-yarnbone" : {
       "upstreamName" : "MohistMC/YarnBone",
-      "upstreamGone" : false
+      "upstreamGone" : true
     },
     "mohistmc-mohistfg" : {
       "upstreamName" : "MohistMC/MohistFG",
